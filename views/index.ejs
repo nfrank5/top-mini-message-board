@@ -1,0 +1,21 @@
+<html>
+  <head>
+    <title>Mini Messages Board</title>
+  </head>
+  <body>
+    <h1>Mini Messages Board</h1>
+    <a href="/new">Send New Message</a>   
+    <ul>
+      <% messages.forEach((message, index) => { %>
+      <li>
+        <ul>
+          <li><%= message.text %></li>
+          <li><%= message.user %></li>
+          <li><%= message.added %></li>
+        </ul>
+        <a href="/index/<%= index %>">Open details</a>
+      </li>
+      <% }); %>
+    </ul>
+  </body>
+</html>
