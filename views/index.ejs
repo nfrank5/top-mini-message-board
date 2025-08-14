@@ -9,9 +9,9 @@
       <% messages.forEach((message, index) => { %>
       <li>
         <ul>
-          <li><%= message.text %></li>
-          <li><%= message.user %></li>
-          <li><%= message.added %></li>
+          <li>Message: <%= message.text %></li>
+          <li>User: <%= message.user %></li>
+          <li>Date: <%= message.added %></li>
         </ul>
         <a href="/index/<%= index %>">Open details</a>
       </li>
